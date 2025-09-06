@@ -1,0 +1,92 @@
+/* Animaciones personalizadas */
+.animated {
+  opacity: 0;
+  transform: translateY(20px);
+  animation-fill-mode: forwards;
+}
+
+.fadeInDown {
+  animation-name: fadeInDown;
+  animation-duration: 1s;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+  animation-duration: 1s;
+}
+
+.zoomIn {
+  animation-name: zoomIn;
+  animation-duration: 1s;
+}
+
+/* Delays */
+.delay-1 { animation-delay: 0.5s; }
+.delay-2 { animation-delay: 1s; }
+.delay-3 { animation-delay: 1.5s; }
+
+/* Keyframes */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.8);}
+  to { opacity: 1; transform: scale(1);}
+}
+
+/* Info desplegable */
+.carousel-caption .info {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  background: rgba(0,0,0,0.5);
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.carousel-caption .info.show {
+  max-height: 200px; /* ajusta según tu contenido */
+  opacity: 1;
+}
+
+/* Fondo estilo Dimension */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica", sans-serif;
+  background: radial-gradient(circle at center, rgba(60, 60, 80, 0.9) 0%, rgba(20, 20, 30, 1) 100%);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Contenedor con sombra y redondeado */
+.container {
+  position: relative;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+/* Imágenes del carrusel */
+.carousel-item img {
+  opacity: 0.85;
+  border-radius: 10px;
+}
+
+/* Fondo en captions */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 15px;
+}

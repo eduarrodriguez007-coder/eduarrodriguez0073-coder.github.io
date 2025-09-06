@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantalla de Bienvenida</title>
+  <link rel="stylesheet" href="StyleFS.css">
+</head>
+<body>
+  <div class="fullscreen" id="fullscreen">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1 class="fade-in">✨ Bienvenido a Mi Tienda ✨</h1>
+      <p class="fade-in delay">La mejor experiencia de compras online</p>
+      <a href="#" class="btn fade-in delay2" id="enterBtn">Entrar</a>
+    </div>
+  </div>
+
+  <script>
+    const fullscreen = document.getElementById('fullscreen');
+    const enterBtn = document.getElementById('enterBtn');
+
+    function goToIndex() {
+      fullscreen.classList.add('fade-out'); 
+      setTimeout(() => {
+        window.location.href = "Plantilla/index.html"; 
+      }, 1000); // 1 segundo de duración
+    }
+
+    
+    enterBtn.addEventListener('click', goToIndex);
+
+    
+    </script>
+</body>
+</html>
